@@ -9,7 +9,7 @@
 # ============================================================
 
 # --- Configuration (EDIT THESE) --------------------------------
-catalog = "main"                    # Unity Catalog catalog
+catalog = "classic_sandbox_h53f9c_catalog"                    # Unity Catalog catalog
 db      = "ml_lifecycle_workshop"   # Schema inside the catalog
 volume  = "datasets"                # Volume for raw data files
 # ---------------------------------------------------------------
